@@ -1,0 +1,1 @@
+This tool looks like AnonGhost DOSER but attacks and operates just like Low Orbit Ion Cannon and it has a awesome GUI look with a LEGIT background image of AnonMafia Cyber Family limited edition background image and this tool is more powerful than the original Low Orbit Ion Cannon it sends out 6mbps with just 10 threads and it sends out 10mbps with 1000 threads 
